@@ -1,9 +1,9 @@
 {
-  "target_gameweek": 14,
-  "target_gw_name": "Gameweek 14",
-  "deadline_utc": "2026-12-05T11:00:00Z",
-  "minutes_remaining": 465.6,
-  "last_checked_utc": "2026-12-05T03:15:22.901345+00:00",
+  "target_gameweek": 16,
+  "target_gw_name": "Gameweek 16",
+  "deadline_utc": "2026-12-19T11:00:00Z",
+  "minutes_remaining": 548.6,
+  "last_checked_utc": "2026-12-19T01:52:20.191689+00:00",
   "execution_completed": false,
   "mode": "dry-run",
   "skipped": false

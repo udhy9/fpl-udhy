@@ -21,7 +21,7 @@
 - **Current 15 sell value (50% profit tax):** £99.6m
 - **Bank:** £2.3m
 - **Spendable budget:** £101.9m
-- **Overall rank:** 3,636,697 — chasing rank (differentials allowed)
+- **Overall rank:** 3,636,696 — chasing rank (differentials allowed)
 
 ### 🔄 Planned Transfers
 | Out | In |
@@ -45,7 +45,7 @@
 | DEF | Thiaw | NEW | 5.34 | 1.09 |
 | DEF | Dasilva | COV | 3.41 | 0.85 |
 | MID | Groß **(VC)** | BHA | 19.36 | 3.02 |
-| MID | Gibbs-White | NFO | 17.66 | 2.21 |
+| MID | Gibbs-White | NFO | 17.65 | 2.21 |
 | MID | Wirtz | LIV | 16.81 | 2.08 |
 | MID | Barnes | NEW | 13.74 | 2.08 |
 | FWD | Haaland **(C)** | MCI | 28.07 | 1.77 |
@@ -54,14 +54,14 @@
 
 ### 🪑 Bench Order
 1. **Raya** (GK) - xP: 2.56
-2. **Tavernier** (MID) - xP: 13.14
+2. **Tavernier** (MID) - xP: 13.13
 3. **Bogle** (DEF) - xP: 10.88
 4. **Hall** (DEF) - xP: 8.79
 
 *Auto-generated at DRY RUN (Preview for Email Review) window.*
 
 ### 🧠 Tactical AI Analysis
-- **Target GW Deadline:** 2026-12-26T11:00:00Z (675.8 min remaining)
+- **Target GW Deadline:** 2026-12-26T11:00:00Z (425.1 min remaining)
 - **Free Transfers Available:** 1 / 5 (in play)
 - **Automated Chip Strategy:** `None (standard gameweek)`
 - **Rationale:** Quantitative xMins optimization applied. Benched Bogle to avoid CS cannibalization vs our attackers; started Thiaw. Benched Hall to avoid CS cannibalization vs our attackers; started Dasilva.
